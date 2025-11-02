@@ -1,0 +1,1022 @@
+[00:00:01.968] Server  LOG      ✓ Ready in 1142ms
+[00:00:05.086] Server  LOG      ○ Compiling / ...
+[00:00:06.049] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:06.064] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:06.070] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:06.082] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:06.101] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:07.304] Browser ERROR   uncaughtError: Error: ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:07.434] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:07.645] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:10.287] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:10.292] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:10.306] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:10.408] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:10.689] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:10.974] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:10.974] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:11.136] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:11.321] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:11.889] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:11.891] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:12.022] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:12.052] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:12.062] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:12.641] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:15.054] Browser ERROR   uncaughtError: Error: ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:15.829] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:15.829] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:24.145] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:01:12.818] Server  LOG      ✓ Compiled in 134ms
+[00:01:13.040] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:01:14.621] Server  LOG      ✓ Compiled in 198ms
+[00:01:14.732] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '@/context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "@/context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:01:17.546] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '../context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "../context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:01:17.550] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '../context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "../context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:01:17.553] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '../context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "../context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:01:17.556] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '../context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "../context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:01:17.563] Server  ERROR    ⨯ ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '../context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "../context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:01:18.034] Browser ERROR   uncaughtError: Error: ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '../context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "../context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:01:18.241] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '../context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "../context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:01:18.353] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '../context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "../context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:02:56.619] Server  LOG      ✓ Compiled in 117ms
+[00:02:57.047] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '../context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "../context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:02.042] Server  LOG      ✓ Compiled in 130ms
+[00:03:03.024] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '../context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "../context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:04.850] Server  LOG      ✓ Compiled in 157ms
+[00:03:05.038] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '../context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "../context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:08.368] Browser ERROR   ./app/components/themeToggle.jsx:2:1
+Module not found: Can't resolve '../context/ThemeContext'
+  1 | "use client";
+> 2 | import { useTheme } from "../context/ThemeContext";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { Moon, Sun } from "lucide-react";
+  4 |
+  5 | export default function ThemeToggle() {
+
+Import traces:
+  Browser:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+  SSR:
+    ./app/components/themeToggle.jsx
+    ./pages/index.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:08.422] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:03:09.022] Server  ERROR   TypeError: Cannot destructure property 'theme' of '(0 , __TURBOPACK__imported__module__$5b$project$5d2f$context$2f$ThemeContext$2e$jsx__$5b$ssr$5d$__$28$ecmascript$29$__.useTheme)(...)' as it is undefined.
+[00:03:09.028] Server  ERROR    ⨯ TypeError: Cannot destructure property 'theme' of '{imported module ./context/ThemeContext.jsx}.useTheme(...)' as it is undefined.
+[00:03:09.034] Server  ERROR    ⨯ TypeError: Cannot destructure property 'theme' of '{imported module ./context/ThemeContext.jsx}.useTheme(...)' as it is undefined.
+[00:03:09.523] Browser ERROR   uncaughtError: TypeError: Cannot destructure property 'theme' of '{imported module ./context/ThemeContext.jsx}.useTheme(...)' as it is undefined.
+[00:03:18.539] Server  ERROR   TypeError: Cannot destructure property 'theme' of '(0 , __TURBOPACK__imported__module__$5b$project$5d2f$context$2f$ThemeContext$2e$jsx__$5b$ssr$5d$__$28$ecmascript$29$__.useTheme)(...)' as it is undefined.
+[00:03:18.546] Server  ERROR    ⨯ TypeError: Cannot destructure property 'theme' of '{imported module ./context/ThemeContext.jsx}.useTheme(...)' as it is undefined.
+[00:03:18.555] Server  ERROR    ⨯ TypeError: Cannot destructure property 'theme' of '{imported module ./context/ThemeContext.jsx}.useTheme(...)' as it is undefined.
+[00:03:19.546] Browser ERROR   uncaughtError: TypeError: Cannot destructure property 'theme' of '{imported module ./context/ThemeContext.jsx}.useTheme(...)' as it is undefined.
+[00:07:38.011] Server  ERROR   TypeError: Cannot destructure property 'theme' of '(0 , __TURBOPACK__imported__module__$5b$project$5d2f$context$2f$ThemeContext$2e$jsx__$5b$ssr$5d$__$28$ecmascript$29$__.useTheme)(...)' as it is undefined.
+[00:07:38.016] Server  ERROR    ⨯ TypeError: Cannot destructure property 'theme' of '{imported module ./context/ThemeContext.jsx}.useTheme(...)' as it is undefined.
+[00:07:38.024] Server  ERROR    ⨯ TypeError: Cannot destructure property 'theme' of '{imported module ./context/ThemeContext.jsx}.useTheme(...)' as it is undefined.
+[00:07:38.602] Browser ERROR   uncaughtError: TypeError: Cannot destructure property 'theme' of '{imported module ./context/ThemeContext.jsx}.useTheme(...)' as it is undefined.
+[00:08:35.243] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:08:35.332] Server  LOG      ✓ Compiled in 166ms
+[00:08:35.333] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:08:36.401] Browser ERROR   uncaughtError: Error: ./pages/index.jsx:19:1
+Parsing ecmascript source code failed
+  17 |       </main>
+  18 |   );
+> 19 | }
+     | ^
+  20 |
+  21 | export async function getServerSideProps() {
+  22 |   const res = await fetch("http://localhost:3000/api/products");
+
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+
+
+[00:08:37.029] Browser ERROR   ./pages/index.jsx:19:1
+Parsing ecmascript source code failed
+  17 |       </main>
+  18 |   );
+> 19 | }
+     | ^
+  20 |
+  21 | export async function getServerSideProps() {
+  22 |   const res = await fetch("http://localhost:3000/api/products");
+
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+[00:08:37.029] Browser ERROR   ./pages/index.jsx
+Code generation for chunk item errored
+An error occurred while generating the chunk item [project]/pages/index.jsx [ssr] (ecmascript)
+
+Caused by:
+- CJS module can't be async.
+
+Debug info:
+- An error occurred while generating the chunk item [project]/pages/index.jsx [ssr] (ecmascript)
+- Execution of <ModuleChunkItem as EcmascriptChunkItem>::content_with_async_module_info failed
+- Execution of EcmascriptChunkItemContent::new failed
+- CJS module can't be async.
+[00:08:37.029] Browser ERROR   ./pages/index.jsx:19:1
+Parsing ecmascript source code failed
+  17 |       </main>
+  18 |   );
+> 19 | }
+     | ^
+  20 |
+  21 | export async function getServerSideProps() {
+  22 |   const res = await fetch("http://localhost:3000/api/products");
+
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+[00:08:37.029] Browser ERROR   ./pages/index.jsx
+Code generation for chunk item errored
+An error occurred while generating the chunk item [project]/pages/index.jsx [ssr] (ecmascript)
+
+Caused by:
+- CJS module can't be async.
+
+Debug info:
+- An error occurred while generating the chunk item [project]/pages/index.jsx [ssr] (ecmascript)
+- Execution of <ModuleChunkItem as EcmascriptChunkItem>::content_with_async_module_info failed
+- Execution of EcmascriptChunkItemContent::new failed
+- CJS module can't be async.
+[00:08:37.029] Browser ERROR   ./pages/index.jsx:19:1
+Parsing ecmascript source code failed
+  17 |       </main>
+  18 |   );
+> 19 | }
+     | ^
+  20 |
+  21 | export async function getServerSideProps() {
+  22 |   const res = await fetch("http://localhost:3000/api/products");
+
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+[00:08:37.029] Browser ERROR   ./pages/index.jsx
+Code generation for chunk item errored
+An error occurred while generating the chunk item [project]/pages/index.jsx [ssr] (ecmascript)
+
+Caused by:
+- CJS module can't be async.
+
+Debug info:
+- An error occurred while generating the chunk item [project]/pages/index.jsx [ssr] (ecmascript)
+- Execution of <ModuleChunkItem as EcmascriptChunkItem>::content_with_async_module_info failed
+- Execution of EcmascriptChunkItemContent::new failed
+- CJS module can't be async.
+[00:08:45.040] Browser ERROR   ./pages/index.jsx:19:1
+Parsing ecmascript source code failed
+  17 |       </main>
+  18 |   );
+> 19 | }
+     | ^
+  20 |
+  21 | export async function getServerSideProps() {
+  22 |   const res = await fetch("http://localhost:3000/api/products");
+
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+[00:08:45.040] Browser ERROR   ./pages/index.jsx
+Code generation for chunk item errored
+An error occurred while generating the chunk item [project]/pages/index.jsx [ssr] (ecmascript)
+
+Caused by:
+- CJS module can't be async.
+
+Debug info:
+- An error occurred while generating the chunk item [project]/pages/index.jsx [ssr] (ecmascript)
+- Execution of <ModuleChunkItem as EcmascriptChunkItem>::content_with_async_module_info failed
+- Execution of EcmascriptChunkItemContent::new failed
+- CJS module can't be async.
+[00:08:48.992] Server  LOG      ✓ Compiled in 144ms
+[00:08:52.956] Server  LOG      ✓ Compiled in 129ms
+[00:09:00.890] Server  LOG      ✓ Compiled in 114ms
+[00:09:05.824] Server  ERROR   ReferenceError: ThemeProvider is not defined
+[00:09:05.840] Server  ERROR    ⨯ ReferenceError: ThemeProvider is not defined
+[00:09:05.847] Server  ERROR    ⨯ ReferenceError: ThemeProvider is not defined
+[00:09:07.451] Browser ERROR   uncaughtError: ReferenceError: ThemeProvider is not defined
+[00:09:19.214] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:09:19.346] Server  LOG      ✓ Compiled in 92ms
+[00:09:19.602] Server  WARN     ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+[00:09:21.045] Browser WARN    Image with src "https://images.unsplash.com/photo-1473188588951-666fce8e7c68?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1574" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:10:00.016] Server  LOG      ✓ Compiled in 138ms
+[00:10:01.062] Server  LOG      ✓ Compiled in 136ms
+[00:10:05.041] Server  LOG      ✓ Compiled in 126ms
+[00:10:07.779] Server  LOG      ✓ Compiled in 138ms
+[00:10:08.820] Server  LOG      ✓ Compiled in 120ms
+[00:10:29.168] Server  LOG      ✓ Compiled in 402ms
+[00:10:31.851] Server  LOG      ✓ Compiled in 169ms
+[00:10:46.170] Server  LOG      ✓ Compiled in 170ms
+[00:10:49.762] Server  LOG      ✓ Compiled in 103ms
+[00:11:12.303] Server  LOG      ✓ Compiled in 108ms
+[00:11:45.301] Server  LOG      ✓ Compiled in 105ms
